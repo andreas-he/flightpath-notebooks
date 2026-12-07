@@ -1,16 +1,36 @@
 {
- "generatedAt": "2026-11-23T17:12:53.451Z",
- "count": 93,
+ "generatedAt": "2026-12-07T07:07:56.820Z",
+ "count": 94,
  "deadlines": [
   {
-   "programme": "ARENA 10.0",
-   "dueIso": "2026-12-06",
+   "programme": "UK AISI Research Residency, Red Team",
+   "dueIso": "2026-12-13",
    "status": "open",
-   "cohort": "Mar 1 – Apr 2, 2027 (5 wks)",
-   "location": "London, UK / LISA, Shoreditch (in-person)",
-   "stipend": "travel, visas, accommodation and meals covered",
-   "source": "https://arena.education/ · https://www.lesswrong.com/posts/AqeCfBTi42vu4j3CW/arena-10-0-call-for-applicants",
+   "cohort": "6 months by default; start date not stated",
+   "location": "London, UK",
+   "stipend": "£65,000–£145,000 (aisafety.com/jobs listing)",
+   "source": "https://job-boards.eu.greenhouse.io/aisi/jobs/5043106101",
    "note": "Anywhere-on-Earth — you have until it is still that date somewhere."
+  },
+  {
+   "programme": "MATS Summer 2027",
+   "dueIso": "2026-12-17",
+   "status": "open",
+   "cohort": "Jun 1 – Aug 20, 2027",
+   "location": "Berkeley + London",
+   "stipend": "$19.2k stipend + $24k compute; housing, food and travel covered",
+   "source": "https://www.matsprogram.org/apply",
+   "note": null
+  },
+  {
+   "programme": "SAIGE Residential Fellowship (NEW program — distinct from the Incubator)",
+   "dueIso": "2026-12-31",
+   "status": "open",
+   "cohort": "12 weeks, March – May 2027",
+   "location": "Tübingen (technical, with ELLIS Institute) / Berlin (governance, with Hertie Sch",
+   "stipend": "€3,000/mo + compute / expense support, no fees",
+   "source": "https://safeaigermany.org/programmes/residential-fellowship/",
+   "note": null
   },
   {
    "programme": "MAISI January 2027 semester",
@@ -19,7 +39,7 @@
    "cohort": "Jan–May 2027",
    "location": "SF Bay Area",
    "stipend": "unknown",
-   "source": "https://www.mathjobs.org/jobs/3788/JAN27 · https://maisi.org/apply",
+   "source": "https://maisi.org/apply",
    "note": null
   },
   {
@@ -30,16 +50,6 @@
    "location": "London / Ontario / San Francisco / remote within US, UK or Canada",
    "stipend": "USD 3,850 / GBP 2,310 / CAD 4,300 per week + ~$15K/mo compute",
    "source": "https://job-boards.greenhouse.io/anthropic/jobs/5183044008",
-   "note": null
-  },
-  {
-   "programme": "MATS Summer 2027",
-   "dueIso": null,
-   "status": "watching",
-   "cohort": "Jun–Aug 2027",
-   "location": "Berkeley + London",
-   "stipend": "$1,250/wk + $2K/wk compute",
-   "source": "matsprogram.org",
    "note": null
   },
   {
@@ -60,16 +70,6 @@
    "location": "Berkeley / remote (historical 2026 terms)",
    "stipend": "unknown for next cycle",
    "source": "https://alignment.openai.com/safety-fellowship/",
-   "note": null
-  },
-  {
-   "programme": "SAIGE Residential Fellowship (NEW program — distinct from the Incubator)",
-   "dueIso": null,
-   "status": "watching",
-   "cohort": "12 weeks from March 2027",
-   "location": "Tübingen (technical, with ELLIS Institute) / Berlin (governance, with Hertie Sch",
-   "stipend": "€3,000/mo + compute / expense support, no fees",
-   "source": "https://safeaigermany.org/programmes/residential-fellowship/",
    "note": null
   },
   {
@@ -136,10 +136,10 @@
    "programme": "LASR 2027 cycle",
    "dueIso": null,
    "status": "watching",
-   "cohort": "Jun–Sep 2027 (13 weeks)",
+   "cohort": "Summer ~Jun–Sep and Autumn ~Sep–Dec 2027",
    "location": "London, UK (full-time in-person)",
    "stipend": "£15,000 + food, office space and travel",
-   "source": "https://www.lasrlabs.org/",
+   "source": "https://www.arcadiaimpact.org/lasr (lasrlabs.org redirects)",
    "note": null
   },
   {
@@ -931,6 +931,16 @@
    "stipend": "unpaid",
    "source": "aisafety.camp (timeline read live 2026-09-22)",
    "note": null
+  },
+  {
+   "programme": "ARENA 10.0",
+   "dueIso": "2026-12-06",
+   "status": "closed",
+   "cohort": "Mar 1 – Apr 2, 2027 (5 wks)",
+   "location": "London, UK / LISA, Shoreditch (in-person)",
+   "stipend": "travel, visas, accommodation and meals covered",
+   "source": "https://www.lesswrong.com/posts/AqeCfBTi42vu4j3CW/arena-10-0-call-for-applicants",
+   "note": "Anywhere-on-Earth — you have until it is still that date somewhere."
   }
  ]
 }
