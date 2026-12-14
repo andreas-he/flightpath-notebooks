@@ -1,16 +1,26 @@
 {
- "generatedAt": "2026-12-07T07:07:56.820Z",
- "count": 94,
+ "generatedAt": "2026-12-14T07:04:57.904Z",
+ "count": 95,
  "deadlines": [
   {
-   "programme": "UK AISI Research Residency, Red Team",
-   "dueIso": "2026-12-13",
+   "programme": "SPAR (Supervised Program for Alignment Research)",
+   "dueIso": "2026-12-14",
    "status": "open",
-   "cohort": "6 months by default; start date not stated",
-   "location": "London, UK",
-   "stipend": "£65,000–£145,000 (aisafety.com/jobs listing)",
-   "source": "https://job-boards.eu.greenhouse.io/aisi/jobs/5043106101",
+   "cohort": "Project period Feb 8 – May 10, 2027; fellow decisions Feb 1; Demo Day May 15; mentor decisions Dec 14",
+   "location": "remote, no residency requirement",
+   "stipend": "volunteer, no pay; approved project expenses covered",
+   "source": "sparai.org",
    "note": "Anywhere-on-Earth — you have until it is still that date somewhere."
+  },
+  {
+   "programme": "BlueDot Deep Field Fellowship (NEW)",
+   "dueIso": "2026-12-15",
+   "status": "open",
+   "cohort": "8 wks full-time: Feb 1 – Mar 26 / Mar 8 – Apr 30 / Apr 12 – Jun 4, 2027",
+   "location": "San Francisco (in-person)",
+   "stipend": "$10,000 where visa rules allow + ~6 months living-cost grant where funding rules allow; flights, housing, food covered",
+   "source": "https://bluedot.org/programs/deep-field",
+   "note": null
   },
   {
    "programme": "MATS Summer 2027",
@@ -23,13 +33,13 @@
    "note": null
   },
   {
-   "programme": "SAIGE Residential Fellowship (NEW program — distinct from the Incubator)",
-   "dueIso": "2026-12-31",
+   "programme": "Pivotal Research Fellowship",
+   "dueIso": "2026-12-17",
    "status": "open",
-   "cohort": "12 weeks, March – May 2027",
-   "location": "Tübingen (technical, with ELLIS Institute) / Berlin (governance, with Hertie Sch",
-   "stipend": "€3,000/mo + compute / expense support, no fees",
-   "source": "https://safeaigermany.org/programmes/residential-fellowship/",
+   "cohort": "Q1 2027 cohort: Jan 18 – Apr 30, 2027 (15 wks, LISA London); next cohort TBA",
+   "location": "London, UK (LISA, in-person)",
+   "stipend": "£15,000–£18,000 (Senior £18,000) + £1,800/mo housing outside London (Q1 terms)",
+   "source": "pivotal-research.org/fellowship · apply.pivotal-research.org",
    "note": null
   },
   {
@@ -40,6 +50,16 @@
    "location": "SF Bay Area",
    "stipend": "unknown",
    "source": "https://maisi.org/apply",
+   "note": null
+  },
+  {
+   "programme": "SAIGE Residential Fellowship (NEW program — distinct from the Incubator)",
+   "dueIso": "2027-01-03",
+   "status": "open",
+   "cohort": "15 Mar – 6 Jun 2027, 12 weeks, full-time",
+   "location": "Tübingen (technical, with ELLIS Institute) / Berlin (governance, with Hertie Sch",
+   "stipend": "€3,000/mo + compute / expense support, no fees",
+   "source": "https://safeaigermany.org/programmes/residential-fellowship/",
    "note": null
   },
   {
@@ -883,16 +903,6 @@
    "note": "Anywhere-on-Earth — you have until it is still that date somewhere."
   },
   {
-   "programme": "Pivotal Research Fellowship",
-   "dueIso": "2026-11-01",
-   "status": "closed",
-   "cohort": "Jan 18 – Apr 30, 2027 (15 wks, LISA London)",
-   "location": "London, UK (LISA, in-person)",
-   "stipend": "£15,000–£18,000 (Senior £18,000) + £1,800/mo housing outside London",
-   "source": "pivotal-research.org/fellowship · apply.pivotal-research.org",
-   "note": null
-  },
-  {
    "programme": "BlueDot Technical AI Safety Project Sprint",
    "dueIso": "2026-11-08",
    "status": "closed",
@@ -913,16 +923,6 @@
    "note": null
   },
   {
-   "programme": "SPAR (Supervised Program for Alignment Research)",
-   "dueIso": "2026-11-16",
-   "status": "closed",
-   "cohort": "Spring project period Feb 8 – May 10, 2027; decisions Feb 1; Demo Day May 15",
-   "location": "remote",
-   "stipend": "no personal compensation; covers project expenses",
-   "source": "sparai.org",
-   "note": null
-  },
-  {
    "programme": "AI Safety Camp (AISC12)",
    "dueIso": "2026-11-16",
    "status": "closed",
@@ -940,6 +940,16 @@
    "location": "London, UK / LISA, Shoreditch (in-person)",
    "stipend": "travel, visas, accommodation and meals covered",
    "source": "https://www.lesswrong.com/posts/AqeCfBTi42vu4j3CW/arena-10-0-call-for-applicants",
+   "note": "Anywhere-on-Earth — you have until it is still that date somewhere."
+  },
+  {
+   "programme": "UK AISI Research Residency, Red Team",
+   "dueIso": "2026-12-13",
+   "status": "closed",
+   "cohort": "6 months by default; start date not stated",
+   "location": "London, UK",
+   "stipend": "£65,000–£145,000 (aisafety.com/jobs listing)",
+   "source": "https://job-boards.eu.greenhouse.io/aisi/jobs/5043106101",
    "note": "Anywhere-on-Earth — you have until it is still that date somewhere."
   }
  ]
